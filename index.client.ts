@@ -5,6 +5,10 @@ import type { PluginClientContext } from "@getpaseo/plugin/client";
 // The composer and Better Paseo's stacked tool rows share "raised".
 // Keep it close to editor.background and reserve input.background for controls.
 export default function contribute(client: PluginClientContext) {
+  // Native uses one accent for links and buttons, and the page background
+  // for the arrow. Lift desktop #6546A3 by 79 per channel to keep its hue
+  // while retaining contrast against the darkest text and lightest surface.
+  const web = typeof document !== "undefined" && !!document.head;
   client.addTheme({
     id: "night-owl",
     name: "Night Owl",
@@ -15,7 +19,7 @@ export default function contribute(client: PluginClientContext) {
       raised: "#051C2F",
       control: "#0B253A",
       border: "#284A65",
-      accent: "#82AAFF",
+      accent: web ? "#82AAFF" : "#B495F2",
       mutedForeground: "#89A4BB",
       ring: "#82AAFF",
       sidebar: "#011627",

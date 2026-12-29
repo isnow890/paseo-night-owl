@@ -48,7 +48,7 @@ The conversation previews use a recreated workspace with sample data, rendered w
 
 ## Compatibility and privacy
 
-The extra Night Owl interactions depend on the desktop and web layout and CSS style queries. Native clients get the palette only. If the markup changes or the browser lacks support, some controls may keep the default blue accent.
+The extra Night Owl interactions depend on the desktop and web layout and CSS style queries. On iOS and Android, Paseo uses one accent for buttons and links and draws the arrow in navy. Night Owl uses a lighter shade of the same purple for legibility. If the markup changes or the browser lacks support, some controls may keep the default blue accent.
 
 The plugin runs on the client. It watches focus and selection in the picker to highlight the active control. It does not read messages or files, make network requests or collect telemetry.
 

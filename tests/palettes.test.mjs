@@ -23,12 +23,28 @@ test("both themes are registered independently with the VS Code editor colors", 
   ]);
 });
 
-test("Night Owl uses the original ANSI blue for links and native fallback buttons", () => {
+test("native actions keep the desktop purple hue with a readable navy arrow", () => {
   const { colors } = themes.find(theme => theme.id === "night-owl");
-  assert.equal(colors.accent, "#82AAFF");
+  assert.equal(colors.accent, "#B495F2");
+  assert.equal(colors.ring, "#82AAFF");
   // Paseo uses the app background as the foreground on accent buttons.
   assert.ok(contrast(colors.background, colors.accent) >= 7);
   assert.ok(contrast(colors.surface4, colors.accent) >= 4.5);
+});
+
+test("web keeps blue links, purple actions and the same surfaces as native", () => {
+  const web = [];
+  globalThis.document = {
+    head: { appendChild() {} },
+    createElement() { return { remove() {} }; },
+  };
+  try {
+    contribute({ addTheme(theme) { web.push(theme); } })();
+    assert.deepEqual(web[0].colors, { ...themes[0].colors, accent: "#82AAFF" });
+    assert.deepEqual(web[1], themes[1]);
+  } finally {
+    delete globalThis.document;
+  }
 });
 
 for (const { name, colors } of themes) {
@@ -65,7 +81,7 @@ test("Night Owl action labels remain readable while hovering, pressing and selec
   assert.ok(contrast(themes[0].colors.mutedForeground, "#112F48") >= 4.5);
   for (const fill of fills) assert.ok(contrast(fill, "#FFFFFF") >= 4.5, fill);
   assert.ok(buttonStyles.includes("style(--colors-surface0: " + themes[0].colors.background + ")"));
-  assert.ok(buttonStyles.includes("style(--colors-accent: " + themes[0].colors.accent + ")"));
+  assert.ok(buttonStyles.includes("style(--colors-accent: #82AAFF)"));
 });
 
 test("each host removes only its own web styles and native clients need no DOM", () => {
