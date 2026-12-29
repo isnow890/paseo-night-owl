@@ -13,9 +13,20 @@ Thank you, [Sarah Drasner](https://github.com/sdras), for creating [Night Owl](h
 
 Use Paseo **0.22.3 or later**. Enable plugins under **Settings → Plugins** on your host. Paseo plugins run as trusted code. You can review the [palettes](index.client.ts) and [desktop and web styles](client/interactions.ts) before installing.
 
+Install the [npm package](https://www.npmjs.com/package/@isnow890/paseo-night-owl) with the Paseo CLI.
+
+```sh
+paseo plugin add npm:@isnow890/paseo-night-owl
+```
+
+<details>
+<summary>Install from GitHub instead</summary>
+
 ```sh
 paseo plugin add git:isnow890/paseo-night-owl
 ```
+
+</details>
 
 Open **Settings → Appearance** and choose **Night Owl** or **Light Owl**. Pick **System** to follow your OS again. Code highlighting has its own **Syntax** setting.
 

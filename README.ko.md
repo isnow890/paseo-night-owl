@@ -13,9 +13,20 @@ VS Code에서 늘 Night Owl을 써 왔습니다. Paseo를 쓰기 시작하니 �
 
 Paseo **0.22.3 이상**에서 사용할 수 있습니다. 호스트의 **설정 → 플러그인**에서 플러그인을 활성화하세요. Paseo 플러그인은 신뢰한 코드로 실행됩니다. 설치 전에 [색상 정의](index.client.ts)와 [데스크톱·웹 스타일](client/interactions.ts)을 확인할 수 있습니다.
 
+Paseo CLI로 [npm 패키지](https://www.npmjs.com/package/@isnow890/paseo-night-owl)를 설치하세요.
+
+```sh
+paseo plugin add npm:@isnow890/paseo-night-owl
+```
+
+<details>
+<summary>GitHub에서 직접 설치하기</summary>
+
 ```sh
 paseo plugin add git:isnow890/paseo-night-owl
 ```
+
+</details>
 
 **설정 → 모양(Appearance)**에서 **Night Owl** 또는 **Light Owl**을 선택하세요. 운영체제 설정을 다시 따르려면 **시스템**을 고르면 됩니다. 코드 구문 강조는 **Syntax**에서 따로 설정합니다.
 
