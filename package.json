@@ -1,0 +1,48 @@
+{
+  "name": "@isnow890/paseo-night-owl",
+  "version": "0.1.0",
+  "files": [
+    "paseo-plugin.json",
+    "index.client.ts",
+    "client/interactions.ts",
+    "OVERVIEW.md",
+    "NIGHT-OWL-LICENSE.md",
+    "assets/",
+    "OVERVIEW.ko.md",
+    "README.ko.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.22.3",
+    "@types/node": "^20.9.0",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  },
+  "description": "Night Owl and Light Owl for Paseo, adapted from Sarah Drasner’s VS Code themes.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isnow890/paseo-night-owl.git"
+  },
+  "author": "isnow890",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "homepage": "https://github.com/isnow890/paseo-night-owl#readme",
+  "bugs": {
+    "url": "https://github.com/isnow890/paseo-night-owl/issues"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "night-owl",
+    "light-owl",
+    "theme"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "paseo-night-owl",
+  "name": "Night Owl for Paseo",
+  "description": "Night Owl and Light Owl for Paseo, adapted from Sarah Drasner’s VS Code themes.",
+  "requirements": {
+    "paseo": ">=0.22.3"
+  },
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/night-owl.png",
+    "assets/light-owl.png",
+    "assets/picker.png"
+  ],
+  "translations": {
+    "ko": {
+      "name": "Night Owl for Paseo",
+      "description": "Sarah Drasner의 VS Code 테마 Night Owl과 Light Owl을 Paseo에 맞게 옮긴 비공식 플러그인입니다.",
+      "media": [
+        "assets/night-owl-ko.png",
+        "assets/light-owl-ko.png",
+        "assets/picker-ko.png"
+      ]
+    }
+  }
+}
